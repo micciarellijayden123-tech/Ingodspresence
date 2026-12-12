@@ -187,7 +187,7 @@ if (picnicForm && picnicFormMessage) {
     event.preventDefault();
 
     const submitButton = picnicForm.querySelector('button[type="submit"]');
-    const originalLabel = submitButton ? submitButton.textContent : 'Register for the Picnic';
+    const originalLabel = submitButton ? submitButton.textContent : 'Register for the Gathering';
 
     if (submitButton) {
       submitButton.disabled = true;
@@ -205,7 +205,7 @@ if (picnicForm && picnicFormMessage) {
       });
 
       if (response.ok) {
-        picnicFormMessage.textContent = 'Thank you for registering! We will share any additional picnic details with you.';
+        picnicFormMessage.textContent = 'Thank you for registering! We will share the date and time with you.';
         picnicForm.reset();
       } else {
         throw new Error('Registration submission failed');
