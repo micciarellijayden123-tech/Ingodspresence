@@ -1529,7 +1529,7 @@ select:focus-visible {
   outline-offset: 3px;
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1200px) {
   .nav {
     flex-wrap: wrap;
     gap: 0.5rem 1rem;
@@ -1945,6 +1945,7 @@ html[data-theme="dark"] .nav {
 .nav-links a {
   min-height: 42px;
   padding: 0.6rem 0.8rem;
+  white-space: nowrap;
   border-radius: 0.75rem;
   transition: background-color 180ms ease, color 180ms ease;
 }
