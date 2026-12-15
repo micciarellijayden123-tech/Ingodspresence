@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=visual-21" />
+    <link rel="stylesheet" href="style.css?v=menu-fix-1" />
   </head>
   <body>
     <header class="hero">
@@ -28,7 +28,11 @@
           />
           <span>Ingodspresence</span>
         </a>
-        <div class="nav-links">
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+          <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+        </div>
+        <div class="nav-links" id="primary-navigation">
           <a href="resources.html">Resources</a>
           <a href="mission.html">Mission</a>
           <a href="donation.html">Donate</a>
@@ -131,6 +135,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=mobile-nav-17"></script>
+    <script src="script.js?v=menu-fix-1"></script>
   </body>
 </html>
