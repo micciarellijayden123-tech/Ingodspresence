@@ -1,4 +1,4 @@
-const yearEl = document.getElementById('year');
+﻿const yearEl = document.getElementById('year');
 const signupForm = document.getElementById('signup-form');
 const formMessage = document.getElementById('form-message');
 const picnicForm = document.getElementById('picnic-registration-form');
