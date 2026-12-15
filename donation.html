@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>Donate - Ingodspresence</title>
+    <meta name="description" content="Support the Ingodspresence ministry and help provide practical care for people in need." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="site.html" class="brand" aria-label="Ingodspresence home">
+          <img src="Logo.jpeg" alt="Ingodspresence logo" class="logo" onerror="this.onerror=null;this.src='logo.svg'" />
+          <span>Ingodspresence</span>
+        </a>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+          <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+        </div>
+        <div class="nav-links" id="primary-navigation">
+          <a href="resources.html">Resources</a>
+          <a href="mission.html">Mission</a>
+          <a href="site.html#picnic-registration">Bible Study Coffee Gathering</a>
+          <a href="donation.html">Donate</a>
+          <a href="site.html#join">Get Involved</a>
+          <a href="admin-login.html">Admin</a>
+        </div>
+      </nav>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Be a Blessing. Change a Life. Support the Ministry.</p>
+          <h1>Support the Ministry. Help People in Need.</h1>
+          <p class="lead">We are passionate about spreading the love of Jesus Christ, helping our communities grow spiritually, and bringing hope to those in need.</p>
+          <div class="hero-actions">
+            <a href="#donate" class="btn btn-primary">Make a Donation Enquiry</a>
+            <a href="mission.html" class="btn btn-secondary">Our Mission</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="badge">Matthew 25:40</div>
+          <h3>Serve others in love</h3>
+          <p>Every act of compassion is an opportunity to serve Christ and encourage those in need.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <section>
+        <div class="section-heading">
+          <p class="eyebrow">How your gift helps</p>
+          <h2>Ministry and practical outreach</h2>
+        </div>
+
+        <div class="donation-story">
+          <p>Through your generous donations, we aim to support spiritual growth through Gospel outreach, provide encouragement and care to vulnerable communities, and bless children in orphanages with essential needs and acts of kindness.</p>
+          <p>Every donation, no matter how big or small, makes a difference. Your support helps us reach more souls, touch more lives, and demonstrate God's love through action.</p>
+          <p>Together, we can build stronger communities, raise hope, and bring more people closer to Christ.</p>
+          <blockquote>"Each of you should give what you have decided in your heart to give." - 2 Corinthians 9:7</blockquote>
+          <p class="donation-call"><strong>Partner with us. Sow a seed. Make a difference. God bless you!</strong></p>
+        </div>
+
+        <div class="feature-grid donation-grid">
+          <article class="feature-card donation-card">
+            <img src="donation-community-outreach.png" alt="Children and ministry volunteers spending time together during community outreach" />
+            <div class="donation-card-body">
+              <h3>Community Outreach</h3>
+              <p>Support fellowship, food, encouragement, and practical help for children and families in underserved communities.</p>
+            </div>
+          </article>
+
+          <article class="feature-card donation-card">
+            <img src="donation-ministry-support.png" alt="Community members gathered for ministry and practical support" />
+            <div class="donation-card-body">
+              <h3>Ministry Support</h3>
+              <p>Help fund Bible study gatherings, discipleship resources, outreach activities, and the ongoing work of the ministry.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="feature-grid donation-impact">
+          <article>
+            <span class="impact-number" aria-hidden="true">01</span>
+            <h3>Share the Gospel</h3>
+            <p>Reach people with biblical truth and encourage them to follow Jesus.</p>
+          </article>
+          <article>
+            <span class="impact-number" aria-hidden="true">02</span>
+            <h3>Care for People</h3>
+            <p>Respond to real needs with practical support, dignity, and compassion.</p>
+          </article>
+          <article>
+            <span class="impact-number" aria-hidden="true">03</span>
+            <h3>Build Disciples</h3>
+            <p>Strengthen believers through teaching, fellowship, and spiritual growth.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="donate" class="section">
+        <div class="container cta-card donation-cta">
+          <div class="donation-cta-copy">
+            <p class="eyebrow">Donation enquiry</p>
+            <h2>Partner with us in ministry and outreach.</h2>
+          </div>
+          <form class="signup-form donation-form" action="https://formspree.io/f/mzdnyzjl" method="POST">
+            <div class="form-field">
+              <label for="donor-name">Name</label>
+              <input id="donor-name" name="name" placeholder="Name" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="donor-email">Email address</label>
+              <input id="donor-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Send Donation Enquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Ingodspresence</p>
+        <p>Serving people and making disciples</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
