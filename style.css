@@ -1078,3 +1078,125 @@ button:disabled {
   border-color: var(--primary);
 }
 
+.statement-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.statement-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1.3rem;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.statement-card-primary {
+  background: linear-gradient(135deg, var(--surface), var(--section-alt));
+}
+
+.statement-card p:last-child {
+  margin-bottom: 0;
+}
+
+.mini-label {
+  margin: 0 0 0.7rem;
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.check-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  color: var(--muted);
+  list-style: none;
+}
+
+.check-list li::before {
+  margin-right: 0.7rem;
+  color: var(--secondary);
+  content: '\2713';
+  font-weight: 800;
+}
+
+.picnic-card {
+  align-items: flex-start;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.picnic-copy {
+  flex: 1 1 320px;
+  max-width: 420px;
+}
+
+.picnic-form-panel,
+.signup-form-panel {
+  flex: 1 1 360px;
+  align-self: flex-start;
+  max-width: 480px;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--card-shadow);
+}
+
+.picnic-form-heading h3 {
+  margin: 0;
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+}
+
+.picnic-form-heading p:last-child {
+  margin: 0.55rem 0 1.4rem;
+  color: var(--muted);
+}
+
+.picnic-form {
+  width: 100%;
+  max-width: none;
+  gap: 1rem;
+}
+
+.picnic-form input {
+  min-height: 3.1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+}
+
+.picnic-form button {
+  align-self: stretch;
+  width: 100%;
+  min-height: 3.25rem;
+}
+
+.picnic-form-message {
+  min-height: 1.6em;
+  margin-top: 0.9rem;
+  color: var(--text);
+}
+
+.verse-ref {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+@media (max-width: 820px) {
+  .statement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .picnic-copy,
+  .picnic-form-panel,
+  .signup-form-panel {
+    max-width: none;
+  }
+}
+
