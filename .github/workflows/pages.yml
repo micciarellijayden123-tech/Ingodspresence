@@ -9,18 +9,20 @@ jobs:
   build-deploy:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       pages: write
       id-token: write
     steps:
       - uses: actions/checkout@v4
       - name: Deploy to GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Stage static site
+        run: |
+          mkdir _site
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='server/' --exclude='_site/' ./ _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            .
-            !server/**
+          path: _site
       - name: Deploy
         uses: actions/deploy-pages@v4
