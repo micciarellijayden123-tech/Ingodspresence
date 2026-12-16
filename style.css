@@ -1582,6 +1582,15 @@ select:focus-visible {
     justify-content: space-between;
   }
 
+  .nav .brand .logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav .nav-links a {
+    min-height: 42px;
+  }
+
   .nav .nav-actions .theme-toggle {
     min-height: 42px;
   }
