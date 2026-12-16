@@ -19,10 +19,11 @@ function setTheme(theme) {
 
   if (themeToggle) {
     const activeTheme = theme === 'system' ? (systemTheme.matches ? 'dark' : 'light') : theme;
-    themeToggle.textContent = activeTheme === 'dark' ? 'Light mode' : 'Dark mode';
+    const nextTheme = activeTheme === 'dark' ? 'light' : 'dark';
+    themeToggle.textContent = nextTheme === 'dark' ? 'Dark mode' : 'Light mode';
     themeToggle.setAttribute('aria-pressed', String(activeTheme === 'dark'));
-    themeToggle.setAttribute('aria-label', `Color theme: ${theme}. Click to change theme.`);
-    themeToggle.title = `Color theme: ${theme}`;
+    themeToggle.setAttribute('aria-label', `Switch to ${nextTheme} mode`);
+    themeToggle.title = `Switch to ${nextTheme} mode`;
   }
 }
 
@@ -42,11 +43,7 @@ if (themeToggle) {
   themeToggle.addEventListener('click', () => {
     const activeTheme = document.documentElement.dataset.theme ||
       (systemTheme.matches ? 'dark' : 'light');
-    const currentPreference = document.documentElement.dataset.theme || 'system';
-    const themeCycle = systemTheme.matches
-      ? ['system', 'light', 'dark']
-      : ['system', 'dark', 'light'];
-    const nextTheme = themeCycle[(themeCycle.indexOf(currentPreference) + 1) % themeCycle.length];
+    const nextTheme = activeTheme === 'dark' ? 'light' : 'dark';
 
     setTheme(nextTheme);
     try {
