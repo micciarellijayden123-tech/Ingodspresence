@@ -1581,6 +1581,10 @@ select:focus-visible {
   .nav-links {
     justify-content: space-between;
   }
+
+  .nav .nav-actions .theme-toggle {
+    min-height: 42px;
+  }
 }
 
 @media (max-width: 820px) {
