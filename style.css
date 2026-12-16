@@ -1753,6 +1753,11 @@ select:focus-visible {
   align-items: center;
   gap: 0.55rem;
   flex: 0 0 auto;
+  order: 3;
+}
+
+.nav-links {
+  order: 2;
 }
 
 .visually-hidden {
