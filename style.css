@@ -1542,13 +1542,38 @@ select:focus-visible {
 
 @media (max-width: 1200px) {
   .nav {
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+  }
+
+  .brand {
+    flex-shrink: 0;
+    gap: 0.55rem;
+    font-size: 1.1rem;
+  }
+
+  .logo {
+    width: 38px;
+    height: 38px;
   }
 
   .nav-links {
+    order: 2;
+    flex: 1 1 auto;
+    min-width: 0;
+    justify-content: flex-end;
+    gap: 0;
+  }
+
+  .nav-links a {
+    min-height: 40px;
+    padding: 0.4rem 0.3rem;
+    font-size: 0.78rem;
+  }
+
+  .nav-actions {
     order: 3;
-    flex: 1 0 100%;
+    margin-left: 0.25rem;
   }
 }
 
@@ -1792,7 +1817,7 @@ body {
   border-color: var(--tertiary);
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 900px) {
   .nav {
     flex-wrap: wrap;
     align-items: center;
