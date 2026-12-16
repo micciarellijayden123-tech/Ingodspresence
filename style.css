@@ -2661,4 +2661,9 @@ html[data-theme="dark"] .theme-toggle:hover {
     box-shadow: none;
     backdrop-filter: none;
   }
+
+  .nav .nav-links a {
+    display: flex;
+    align-items: center;
+  }
 }
