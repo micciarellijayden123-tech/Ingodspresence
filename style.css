@@ -1573,7 +1573,7 @@ select:focus-visible {
 
   .nav-actions {
     order: 3;
-    margin-left: 0.25rem;
+    margin-left: 0.5rem;
   }
 }
 
@@ -2591,9 +2591,9 @@ button:not(.nav-toggle):not(.theme-toggle):not(.theme-settings-toggle):not(:disa
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.45rem;
+  gap: 0.6rem;
   min-height: 44px;
-  padding: 0.55rem 0.9rem;
+  padding: 0.55rem 1rem;
   border: 1px solid var(--border);
   border-radius: 999px;
   background-color: var(--surface);
