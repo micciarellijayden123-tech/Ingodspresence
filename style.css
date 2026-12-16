@@ -2536,3 +2536,79 @@ html[data-theme="light"] .testimonial-box {
     padding: 0.75rem;
   }
 }
+
+.btn,
+button:not(.nav-toggle):not(.theme-toggle):not(.theme-settings-toggle),
+html[data-theme="dark"] .btn,
+html[data-theme="dark"] button:not(.nav-toggle):not(.theme-toggle):not(.theme-settings-toggle) {
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 999px;
+  background-color: #f5f5f7;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0) 68%),
+    linear-gradient(105deg, #ffb7c1 0%, #ffd1a8 20%, #fff0ad 40%, #c1edce 60%, #b9dcff 80%, #d7c4ff 100%);
+  background-size: 100% 100%, 200% 100%;
+  color: #1d1d1f;
+  box-shadow: 0 8px 20px rgba(60, 60, 67, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.btn:hover,
+button:not(.nav-toggle):not(.theme-toggle):not(.theme-settings-toggle):not(:disabled):hover,
+html[data-theme="dark"] .btn:hover,
+html[data-theme="dark"] button:not(.nav-toggle):not(.theme-toggle):not(.theme-settings-toggle):not(:disabled):hover {
+  background-position: 0 0, 100% 0;
+  box-shadow: 0 11px 26px rgba(60, 60, 67, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  transform: translateY(-1px);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.74);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.12)),
+    linear-gradient(110deg, #ffb7c1, #ffd1a8 24%, #fff0ad 48%, #c1edce 72%, #b9dcff);
+  color: #1d1d1f;
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(60, 60, 67, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.theme-toggle::before {
+  content: "\263E";
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.theme-toggle[aria-pressed="true"]::before {
+  content: "\2600";
+}
+
+.theme-toggle:hover {
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 9px 22px rgba(60, 60, 67, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .theme-toggle {
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(35, 44, 60, 0.88);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.02)),
+    linear-gradient(110deg, #3e5069, #38465e 30%, #45486a 62%, #536987);
+  color: #f5f5f7;
+  text-shadow: 0 1px 2px rgba(0,  0, 0, 0.25);
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
