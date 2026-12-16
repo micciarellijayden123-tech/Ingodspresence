@@ -1565,9 +1565,9 @@ select:focus-visible {
     gap: 0;
   }
 
-  .nav-links a {
+  .nav .nav-links a {
     min-height: 40px;
-    padding: 0.4rem 0.3rem;
+    padding: 0.4rem 0.45rem;
     font-size: 0.78rem;
   }
 
