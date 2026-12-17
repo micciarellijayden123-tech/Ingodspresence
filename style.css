@@ -2698,6 +2698,27 @@ html[data-theme="dark"] .theme-toggle:hover {
 }
 
 @media (min-width: 901px) {
+  .nav {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: clamp(1rem, 2vw, 2rem);
+  }
+
+  .nav .brand {
+    justify-self: start;
+  }
+
+  .nav .nav-links {
+    width: 100%;
+    justify-self: stretch;
+    justify-content: center;
+  }
+
+  .nav .nav-actions {
+    justify-self: end;
+    margin-left: 0;
+  }
+
   html .nav .nav-links {
     background: transparent;
     border: 0;
