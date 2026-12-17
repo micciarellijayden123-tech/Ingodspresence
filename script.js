@@ -185,3 +185,74 @@ if (picnicForm && picnicFormMessage) {
     }
   });
 }
+
+async function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+
+  const textArea = document.createElement('textarea');
+  textArea.value = text;
+  textArea.setAttribute('readonly', '');
+  textArea.style.position = 'fixed';
+  textArea.style.opacity = '0';
+  document.body.appendChild(textArea);
+  textArea.select();
+  const copied = document.execCommand('copy');
+  document.body.removeChild(textArea);
+  if (!copied) {
+    throw new Error('Copy command failed');
+  }
+}
+
+document.querySelectorAll('.copy-detail-button').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const status = button.closest('.donation-bank-account')?.querySelector('.copy-status');
+    const originalLabel = button.textContent;
+
+    try {
+      await copyText(button.dataset.copy);
+      button.textContent = 'Copied';
+      if (status) status.textContent = 'Copied to clipboard';
+    } catch (error) {
+      button.textContent = 'Try again';
+      if (status) status.textContent = 'Could not copy. Please copy it manually.';
+    }
+
+    window.setTimeout(() => {
+      button.textContent = originalLabel;
+      if (status) status.textContent = '';
+    }, 1800);
+  });
+});
+
+const copyAllButton = document.querySelector('[data-copy-all]');
+if (copyAllButton) {
+  copyAllButton.addEventListener('click', async () => {
+    const status = copyAllButton.parentElement.querySelector('.copy-status');
+    const allDetails = [
+      'Bank: Standard Bank',
+      'Branch: Vereeniging',
+      'Branch code: 4637',
+      'Account holder: The Director in Gods Presence Clothing (Pty) Ltd',
+      'Account number: 10270909514',
+      'Account type: Current',
+      'SWIFT code: SBZAZAJJ',
+    ].join('\n');
+
+    try {
+      await copyText(allDetails);
+      copyAllButton.textContent = 'Copied';
+      if (status) status.textContent = 'All bank details copied';
+    } catch (error) {
+      copyAllButton.textContent = 'Try again';
+      if (status) status.textContent = 'Could not copy. Please copy the details manually.';
+    }
+
+    window.setTimeout(() => {
+      copyAllButton.textContent = 'Copy all details';
+      if (status) status.textContent = '';
+    }, 1800);
+  });
+}

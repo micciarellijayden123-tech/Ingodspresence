@@ -2561,9 +2561,53 @@ html[data-theme="light"] .testimonial-box {
 }
 
 .donation-bank-account dd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
   margin: 0;
   font-weight: 600;
   overflow-wrap: anywhere;
+}
+
+.donation-bank-account dd span {
+  min-width: 0;
+}
+
+.copy-detail-button,
+.copy-all-button {
+  flex: none;
+  min-height: 36px;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 10px var(--shadow);
+}
+
+.copy-detail-button:hover,
+.copy-detail-button:focus-visible,
+.copy-all-button:hover,
+.copy-all-button:focus-visible {
+  background: var(--surface-soft);
+  transform: translateY(-1px);
+}
+
+.donation-bank-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.copy-status {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
 .donation-bank-note {
