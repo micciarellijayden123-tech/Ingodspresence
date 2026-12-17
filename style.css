@@ -2702,19 +2702,28 @@ html[data-theme="dark"] .theme-toggle:hover {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
     column-gap: clamp(1rem, 2vw, 2rem);
+    align-items: center;
   }
 
   .nav .brand {
+    grid-column: 1;
+    grid-row: 1;
     justify-self: start;
+    white-space: nowrap;
   }
 
   .nav .nav-links {
+    grid-column: 2;
+    grid-row: 1;
     width: 100%;
     justify-self: stretch;
     justify-content: center;
+    flex-wrap: nowrap;
   }
 
   .nav .nav-actions {
+    grid-column: 3;
+    grid-row: 1;
     justify-self: end;
     margin-left: 0;
   }
