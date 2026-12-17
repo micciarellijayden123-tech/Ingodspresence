@@ -2703,6 +2703,7 @@ html[data-theme="dark"] .theme-toggle:hover {
     grid-template-columns: auto minmax(0, 1fr) auto;
     column-gap: clamp(1rem, 2vw, 2rem);
     align-items: center;
+    min-height: 72px;
   }
 
   .nav .brand {
@@ -2710,14 +2711,17 @@ html[data-theme="dark"] .theme-toggle:hover {
     grid-row: 1;
     justify-self: start;
     white-space: nowrap;
+    height: 44px;
   }
 
   .nav .nav-links {
     grid-column: 2;
     grid-row: 1;
     width: 100%;
+    height: 44px;
     justify-self: stretch;
     justify-content: center;
+    align-items: center;
     flex-wrap: nowrap;
   }
 
@@ -2725,7 +2729,16 @@ html[data-theme="dark"] .theme-toggle:hover {
     grid-column: 3;
     grid-row: 1;
     justify-self: end;
+    height: 44px;
+    align-items: center;
     margin-left: 0;
+  }
+
+  .nav .nav-links a {
+    display: inline-flex;
+    height: 44px;
+    min-height: 44px;
+    align-items: center;
   }
 
   html .nav .nav-links {
