@@ -12,7 +12,7 @@ const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
 
 function setTheme(theme) {
   if (theme === 'system') {
-    delete document.documentElement.dataset.theme;
+    document.documentElement.dataset.theme = systemTheme.matches ? 'dark' : 'light';
   } else {
     document.documentElement.dataset.theme = theme;
   }

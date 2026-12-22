@@ -41,8 +41,8 @@ html[data-theme="dark"] {
   --muted: #acb9ca;
   --primary: #ff5d73;
   --primary-dark: #ff9f1c;
-  --button-primary-bg: transparent;
-  --button-primary-hover: rgba(255, 255, 255, 0.04);
+  --button-primary-bg: #0a84ff;
+  --button-primary-hover: #409cff;
   --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23acb9ca' stroke-width='1.8'%3E%3Cpath d='m5 7.5 5 5 5-5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --accent: #ffe14a;
   --border: #2a3b52;
@@ -2273,6 +2273,80 @@ button:disabled {
   cursor: not-allowed;
   opacity: 0.56;
   transform: none;
+}
+
+html[data-theme="dark"] .btn,
+html[data-theme="dark"] button {
+  min-height: 44px;
+  border-radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html[data-theme="dark"] .btn-primary,
+html[data-theme="dark"] .signup-form button,
+html[data-theme="dark"] .copy-detail-button,
+html[data-theme="dark"] .copy-all-button {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #0a84ff;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0));
+  color: #ffffff;
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+html[data-theme="dark"] .btn-primary:hover,
+html[data-theme="dark"] .signup-form button:hover,
+html[data-theme="dark"] .copy-detail-button:hover,
+html[data-theme="dark"] .copy-all-button:hover {
+  background: #409cff;
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  box-shadow:
+    0 10px 22px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+
+html[data-theme="dark"] .btn-secondary,
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .nav-toggle,
+html[data-theme="dark"] .theme-settings-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(44, 44, 46, 0.82);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.01));
+  color: #f5f5f7;
+  box-shadow:
+    0 7px 16px rgba(0, 0, 0, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+html[data-theme="dark"] .btn-secondary:hover,
+html[data-theme="dark"] .theme-toggle:hover,
+html[data-theme="dark"] .nav-toggle:hover,
+html[data-theme="dark"] .theme-settings-toggle:hover {
+  background: rgba(58, 58, 60, 0.92);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  box-shadow:
+    0 9px 20px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="dark"] .btn:focus-visible,
+html[data-theme="dark"] button:focus-visible {
+  outline: 3px solid rgba(10, 132, 255, 0.46);
+  outline-offset: 3px;
+}
+
+html[data-theme="dark"] .copy-detail-button,
+html[data-theme="dark"] .copy-all-button {
+  min-height: 36px;
+  border-radius: 10px;
+  font-size: 0.78rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
