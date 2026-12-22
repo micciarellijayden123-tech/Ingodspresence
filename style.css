@@ -2935,3 +2935,8 @@ html[data-theme="dark"] input[type="submit"].btn-primary {
   background-color: rgba(10, 132, 255, 0.34) !important;
   border-color: rgba(180, 220, 255, 0.42) !important;
 }
+
+html[data-theme="dark"] .picnic-copy .eyebrow,
+html[data-theme="dark"] .picnic-form-heading .eyebrow {
+  color: var(--muted) !important;
+}
