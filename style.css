@@ -1181,17 +1181,33 @@ html[data-theme="dark"] .merch-contact:focus-within::before {
 
 html[data-theme="dark"] #mission {
   position: relative;
+  z-index: 1;
+  isolation: isolate;
+  background: #0d1420 !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.055);
   margin-bottom: 0;
 }
 
 html[data-theme="dark"] #resources.section-alt {
-  background: #101827;
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  background: #111b2a !important;
+  background-color: #111b2a !important;
+  background-image: none !important;
   border-top: 1px solid rgba(255, 255, 255, 0.075);
   border-bottom: 1px solid rgba(255, 255, 255, 0.075);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.018),
     inset 0 -1px 0 rgba(255, 255, 255, 0.018);
+}
+
+html[data-theme="dark"] #resources.section-alt::before,
+html[data-theme="dark"] #resources.section-alt::after,
+html[data-theme="dark"] #mission::before,
+html[data-theme="dark"] #mission::after {
+  content: none !important;
+  display: none !important;
 }
 
 html[data-theme="dark"] #resources .product-card {
