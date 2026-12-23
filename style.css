@@ -70,7 +70,7 @@ html[data-theme="dark"] {
     #4d8dff 80%,
     #a66bff 100%
   );
-  --cta-bg: #162a39;
+  --cta-bg: #151f2f;
   --welcome-glow: none;
   color-scheme: dark;
 }
